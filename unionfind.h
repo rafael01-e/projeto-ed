@@ -1,8 +1,4 @@
 /*
- * unionfind.h - TAD Union-Find (Conjuntos Disjuntos)
- *
- * Estrutura de Dados I (2026.2) - Projeto Final (3a avaliacao)
- *
  * Mantem uma colecao de N elementos (numerados de 0 a N-1) divididos em
  * grupos disjuntos. Cada grupo e representado como uma arvore dentro de
  * um vetor de pais (floresta). A raiz de cada arvore e o "representante"

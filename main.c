@@ -1,7 +1,4 @@
 /*
- * main.c - Programa de demonstracao do TAD Union-Find
- *
- * Estrutura de Dados I (2026.2) - Projeto Final (3a avaliacao)
  *
  * Le uma sequencia de ligacoes entre elementos e, apos cada uma, informa
  * quantos grupos existem. Ao final, responde consultas do tipo

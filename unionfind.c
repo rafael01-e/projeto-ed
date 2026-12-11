@@ -1,9 +1,3 @@
-/*
- * unionfind.c - Implementacao do TAD Union-Find (Conjuntos Disjuntos)
- *
- * Estrutura de Dados I (2026.2) - Projeto Final (3a avaliacao)
- */
-
 #include <stdio.h>
 #include <stdlib.h>
 #include "unionfind.h"

@@ -1,14 +1,14 @@
 # Union-Find (Conjuntos Disjuntos) em C
 
-Projeto Final de **Estrutura de Dados I (2026.2)**, terceira avaliação.
+Projeto Final de **Estrutura de Dados**
 UFPB, Prof. Daniel Faustino Lacerda de Souza.
 
 | | |
 |---|---|
 | **Aluno** | Rafael Ferreira Vasconcelos |
-| **Matrícula** | `PREENCHER_MATRICULA` |
+| **Matrícula** | 	20250044557 |
 | **Algoritmo escolhido** | Algoritmo 16: Union-Find (conjuntos disjuntos) |
-| **Vídeo** | `PREENCHER_LINK_DO_VIDEO` |
+| **Vídeo** |  |
 
 ## O que o programa faz
 

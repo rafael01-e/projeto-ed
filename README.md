@@ -8,7 +8,7 @@ UFPB, Prof. Daniel Faustino Lacerda de Souza.
 | **Aluno** | Rafael Ferreira Vasconcelos |
 | **Matrícula** | 	20250044557 |
 | **Algoritmo escolhido** | Algoritmo 16: Union-Find (conjuntos disjuntos) |
-| **Vídeo** |  |
+| **Vídeo** | https://youtu.be/izBRhcsW-xg |
 
 ## O que o programa faz
 

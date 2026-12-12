@@ -1,21 +1,3 @@
-/*
- *
- * Le uma sequencia de ligacoes entre elementos e, apos cada uma, informa
- * quantos grupos existem. Ao final, responde consultas do tipo
- * "os elementos a e b estao ligados?".
- *
- * Formato da entrada (ver README.md):
- *   N M          -> numero de elementos (0..N-1) e numero de ligacoes
- *   a b          -> M linhas, uma ligacao por linha
- *   Q            -> numero de consultas
- *   x y          -> Q linhas, uma consulta por linha
- *
- * Uso:
- *   ./unionfind [-v] [arquivo_de_entrada]
- *   Sem arquivo, le da entrada padrao. Com -v (verboso), mostra o vetor
- *   de pais e tamanhos depois de cada ligacao.
- */
-
 #include <stdio.h>
 #include <string.h>
 #include "unionfind.h"

@@ -1,19 +1,3 @@
-/*
- * Mantem uma colecao de N elementos (numerados de 0 a N-1) divididos em
- * grupos disjuntos. Cada grupo e representado como uma arvore dentro de
- * um vetor de pais (floresta). A raiz de cada arvore e o "representante"
- * do grupo.
- *
- * Otimizacoes implementadas:
- *   - Uniao por tamanho: a arvore menor e pendurada na raiz da maior,
- *     o que mantem a altura das arvores em O(log N).
- *   - Compressao de caminho: durante o find, todos os nos visitados
- *     passam a apontar direto para a raiz.
- *
- * Com as duas otimizacoes juntas, cada operacao custa O(alfa(N)) amortizado,
- * onde alfa e a inversa da funcao de Ackermann (na pratica, <= 4).
- */
-
 #ifndef UNIONFIND_H
 #define UNIONFIND_H
 
